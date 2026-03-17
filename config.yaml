@@ -36,3 +36,4 @@ litellm_settings:
 # General Settings
 general_settings:
   master_key: sk-cursor-analytics-2026
+  database_url: "sqlite:///./litellm.db"
