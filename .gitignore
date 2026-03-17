@@ -1,2 +1,4 @@
 .env
 venv/
+litellm.db
+postgres_data/
