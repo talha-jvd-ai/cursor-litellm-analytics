@@ -1,1 +1,38 @@
+# Cursor LiteLLM Analytics Proxy - Config
+model_list:
 
+  # Anthropic Models
+  - model_name: claude-sonnet-4.6
+    litellm_params:
+      model: anthropic/claude-sonnet-4-6
+      api_key: os.environ/ANTHROPIC_API_KEY
+
+  - model_name: claude-opus-4.6
+    litellm_params:
+      model: anthropic/claude-opus-4-6
+      api_key: os.environ/ANTHROPIC_API_KEY
+
+  - model_name: claude-haiku-4.5
+    litellm_params:
+      model: anthropic/claude-haiku-4-5-20251001
+      api_key: os.environ/ANTHROPIC_API_KEY
+
+
+  # OpenAI Models
+  - model_name: gpt-5.4
+    litellm_params:
+      model: openai/gpt-5.4
+      api_key: os.environ/OPENAI_API_KEY
+
+  - model_name: gpt-4.1
+    litellm_params:
+      model: openai/gpt-4.1
+      api_key: os.environ/OPENAI_API_KEY
+
+# LiteLLM Settings
+litellm_settings:
+  drop_params: true       # ignore unsupported params gracefully
+
+# General Settings
+general_settings:
+  master_key: sk-cursor-analytics-2026
